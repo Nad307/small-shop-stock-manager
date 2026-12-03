@@ -1,0 +1,10 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Local runtime data & secrets (never commit to GitHub)
+admin.json
+shop.json
+audit.log
+audit.sha256
+stock_report.csv
